@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=LingoScreen
+Comment=AI-powered desktop text translator
+Exec=@APP_PATH@/run.sh
+Path=@APP_PATH@
+Icon=@APP_PATH@/assets/icon.svg
+Terminal=false
+Categories=Utility;
+StartupNotify=false
